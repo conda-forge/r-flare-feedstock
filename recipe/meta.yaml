@@ -3,7 +3,7 @@
 
 package:
   name: r-flare
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 983b4dde484f9e509fe438133f96a372c7aae59e7d4cf0196cf9a496e516f1bd
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
